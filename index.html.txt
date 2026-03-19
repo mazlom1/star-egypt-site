@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>اختبارات ستار إيجيبت</title>
+<style>
+body {
+    font-family: Arial;
+    direction: rtl;
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+}
+</style>
+</head>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"></script>
+<body>
+
+<h1>⭐ اختبارات نادي ستار إيجيبت</h1>
+
+<div class="container">
+    <h2>سجل الآن</h2>
+
+    <input type="text" id="name" placeholder="الاسم بالكامل">
+    <input type="number" id="age" placeholder="العمر">
+    <input type="text" id="phone" placeholder="رقم الهاتف">
+
+    <select id="position">
+        <option>اختر المركز</option>
+        <option>مهاجم</option>
+        <option>وسط</option>
+        <option>دفاع</option>
+        <option>حارس مرمى</option>
+    </select>
+
+    <input type="file" id="video">
+
+    <button onclick="submitForm()">تسجيل</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

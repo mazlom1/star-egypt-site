@@ -1,0 +1,28 @@
+function submitForm() {
+    let name = document.getElementById("name").value;
+    let age = document.getElementById("age").value;
+    let phone = document.getElementById("phone").value;
+    let position = document.getElementById("position").value;
+
+    if (!name || !age || !phone) {
+        alert("من فضلك املأ كل البيانات");
+        return;
+    }
+
+    const player = {
+        name: name,
+        age: age,
+        phone: phone,
+        position: position,
+        date: new Date().toLocaleString()
+    };
+
+    // حفظ في LocalStorage (مؤقت)
+    let players = JSON.parse(localStorage.getItem("players")) || [];
+    players.push(player);
+    localStorage.setItem("players", JSON.stringify(players));
+
+    document.getElementById("message").innerText = "تم التسجيل بنجاح ✅";
+
+    console.log(player);
+}
